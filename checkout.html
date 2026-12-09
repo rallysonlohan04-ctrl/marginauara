@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Finalizar pedido — MARGINAUARA</title>
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/a11y.css">
+<script>try{var v=localStorage.getItem("marginauara-vision");if(v)document.documentElement.setAttribute("data-vision",v)}catch(e){}</script>
+</head>
+<body class="co">
+<header class="co__bar"><a href="index.html#compre" aria-label="Voltar ao site"><img src="assets/logo.png" alt="MARGINAUARA" width="120" height="62"></a><a class="co__back" href="index.html#compre">← Voltar à loja</a></header>
+
+<main class="co__main">
+  <div class="co__form">
+    <p class="eyebrow">Finalizar pedido</p>
+    <h1 class="co__h">Seus dados e entrega</h1>
+    <form id="coForm" novalidate>
+      <fieldset><p class="legend">Contato</p>
+        <label class="f f--full"><span>Nome completo</span><input name="name" autocomplete="name" required></label>
+        <label class="f"><span>E-mail</span><input name="email" type="email" autocomplete="email" required></label>
+        <label class="f"><span>Telefone / WhatsApp</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(92) 90000-0000" required></label>
+      </fieldset>
+      <fieldset><p class="legend">Endereço de entrega</p>
+        <label class="f" style="--s:2"><span>CEP</span><input name="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000" required></label>
+        <label class="f" style="--s:4"><span>Rua</span><input name="street" autocomplete="address-line1" required></label>
+        <label class="f" style="--s:2"><span>Número</span><input name="number" required></label>
+        <label class="f" style="--s:4"><span>Complemento <em>(opcional)</em></span><input name="complement" autocomplete="address-line2"></label>
+        <label class="f" style="--s:3"><span>Bairro</span><input name="district" required></label>
+        <label class="f" style="--s:2"><span>Cidade</span><input name="city" autocomplete="address-level2" required></label>
+        <label class="f" style="--s:1"><span>UF</span><input name="state" maxlength="2" autocomplete="address-level1" placeholder="AM" required></label>
+      </fieldset>
+      <div class="co__err" id="coErr" role="alert" hidden></div>
+      <button class="btn btn--red co__go" type="submit" id="coGo"><span>Ir para o pagamento</span></button>
+      <p class="co__fine">O pagamento é feito no ambiente seguro do Mercado Pago. O pedido só é considerado pago depois da confirmação do Mercado Pago.</p>
+    </form>
+  </div>
+
+  <aside class="co__sum" aria-label="Resumo do pedido">
+    <p class="eyebrow">Resumo</p>
+    <img src="assets/mockup-flutuando.jpg" alt="" class="co__img">
+    <h2 class="co__prod">MARGINAUARA<small>Marginalia Urbana · Edição impressa · 25 × 20 cm · Grampo</small></h2>
+    <dl class="co__lines">
+      <div><dt>Valor unitário</dt><dd id="sUnit"></dd></div>
+      <div><dt>Quantidade</dt><dd class="co__q"><button type="button" id="sMinus" aria-label="Diminuir">−</button><b id="sQty">1</b><button type="button" id="sPlus" aria-label="Aumentar">+</button></dd></div>
+      <div class="co__total"><dt>Total</dt><dd id="sTotal"></dd></div>
+    </dl>
+    <p class="co__pay"><span>Forma de pagamento</span>Pagamento processado pelo Mercado Pago — as opções (como Pix e cartão) aparecem na tela de pagamento, conforme a conta da loja.</p>
+  </aside>
+</main>
+<script src="js/config.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/a11y.js"></script>
+</body>
+</html>

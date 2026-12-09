@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Retorno do pagamento — MARGINAUARA</title>
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/a11y.css">
+<script>try{var v=localStorage.getItem("marginauara-vision");if(v)document.documentElement.setAttribute("data-vision",v)}catch(e){}</script>
+</head>
+<body class="co">
+<header class="co__bar"><a href="index.html#compre" aria-label="Voltar ao site"><img src="assets/logo.png" alt="MARGINAUARA" width="120" height="62"></a><a class="co__back" href="index.html#compre">← Voltar à loja</a></header>
+
+<main class="co__main co__main--one">
+  <div class="co__form">
+    <p class="eyebrow" id="pEye">Retorno do pagamento</p>
+    <h1 class="co__h" id="pTitle">Obrigado.</h1>
+    <p id="pText" class="co__lead"></p>
+    <p class="co__fine" id="pRef"></p>
+    <p><a class="btn btn--ghost" href="index.html"><span>Voltar ao site</span></a></p>
+  </div>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), st=q.get("status")||q.get("collection_status")||"", ref=q.get("external_reference")||"";
+  var t=document.getElementById("pTitle"), x=document.getElementById("pText");
+  // O status na URL é só informativo: a confirmação oficial vem do Mercado Pago (e-mail/painel/webhook).
+  if(st==="approved"){t.textContent="Pagamento recebido pelo Mercado Pago.";x.textContent="O Mercado Pago informou aprovação. Você receberá a confirmação por e-mail do Mercado Pago; a MARGINAUARA confirma o pedido após conferir o pagamento no painel.";}
+  else if(st==="pending"||st==="in_process"){t.textContent="Pagamento pendente.";x.textContent="O pagamento ainda não foi confirmado. Se você escolheu Pix ou boleto, ele será confirmado depois de pago.";}
+  else if(st==="failure"||st==="rejected"||st==="cancelled"){t.textContent="O pagamento não foi concluído.";x.textContent="Nenhuma cobrança foi confirmada. Você pode tentar novamente pela loja.";}
+  else{t.textContent="Pedido";x.textContent="Não há informação de pagamento nesta página. Para comprar, volte à loja.";}
+  if(ref)document.getElementById("pRef").textContent="Referência do pedido: "+ref;
+})();
+</script>
+<script src="js/a11y.js"></script>
+</body>
+</html>

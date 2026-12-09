@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MARGINAUARA — A cidade também é página.</title>
+<meta name="description" content="MARGINAUARA — Marginalia Urbana: Graffiti e Pixação na Cena Manauara. Revista autoral.">
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:title" content="MARGINAUARA">
+<meta property="og:description" content="A cidade também é página. Revista autoral sobre graffiti e pixação em Manaus.">
+<meta property="og:image" content="assets/mockup-parede.jpg">
+<link rel="preload" as="image" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/a11y.css">
+<script>try{var v=localStorage.getItem("marginauara-vision");if(v)document.documentElement.setAttribute("data-vision",v)}catch(e){}</script>
+</head>
+<body class="no-js">
+<script>document.body.classList.replace("no-js","js")</script>
+
+<div class="intro" id="intro" aria-hidden="true"><img src="assets/icone.png" alt="" width="760" height="990"><i></i></div>
+
+<a class="skip" href="#revista">Pular para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#home" aria-label="MARGINAUARA — início">
+    <img src="assets/icone.png" alt="MARGINAUARA" width="760" height="990">
+  </a>
+  <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+    <span class="sr">Menu</span><i></i><i></i>
+  </button>
+  <nav class="nav__menu" id="navMenu" aria-label="Principal">
+    <a href="#revista">A revista</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#artistas">Artistas</a>
+    <a href="#universo">Universo</a>
+    <a href="#compre" class="nav__cta">Compre</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HOME / HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grain" aria-hidden="true"></div>
+
+  <div class="hero__marks" aria-hidden="true"><b data-depth="-28">✕</b><b data-depth="22">✕</b><b data-depth="-14">✕</b><span data-depth="18"></span></div>
+  <canvas class="hero__spray" id="spray" aria-hidden="true"></canvas>
+
+  <div class="hero__stage" id="stage">
+    <div class="mag-scene" id="magScene" role="img" aria-label="Revista MARGINAUARA em 3D, horizontal, com grampo canoa. Mova o cursor ou arraste para girar.">
+      <div class="mag-shadow" id="magShadow"></div>
+      <div class="mag" id="mag">
+        <div class="mag__f mag__back"></div>
+        <div class="mag__f mag__edge"></div>
+        <div class="mag__f mag__top"></div>
+        <div class="mag__f mag__bottom"></div>
+        <div class="mag__f mag__spine"><b></b><b></b></div>
+        <div class="mag__f mag__front"><img src="assets/capa-frontal.jpg" alt="" width="1738" height="1318" decoding="async"><i class="mag__sheen"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__copy">
+    <div class="hero__word" id="heroWord" role="img" aria-label="MARGINAUARA" data-reveal><img class="hw__base" src="assets/logo.png" alt="" width="2171" height="1117"><img class="hw__lit" src="assets/logo.png" alt="" width="2171" height="1117" aria-hidden="true"></div>
+    <p class="eyebrow" data-reveal>Marginalia Urbana · Graffiti e Pixação · Manaus</p>
+    <h1 class="hero__phrase split" data-reveal><span class="sr">MARGINAUARA — </span>A cidade também<br>é página.</h1>
+    <p class="hero__lead" data-reveal>Revista autoral de Design Editorial que documenta, apresenta e valoriza o graffiti, a pixação e as expressões visuais urbanas de Manaus.</p>
+    <div class="hero__actions" data-reveal>
+      <a class="btn btn--ghost" href="#revista"><span>Conhecer a publicação</span></a>
+      <a class="btn btn--red" href="#compre"><span>Comprar a revista</span></a>
+    </div>
+  </div>
+
+  <a class="hero__scroll" href="#revista" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker__track"><span>MARGINAUARA ✕ GRAFFITI ✕ PIXAÇÃO ✕ MANAUS ✕ LETRAS ✕ MUROS ✕ TAGS ✕ </span><span>MARGINAUARA ✕ GRAFFITI ✕ PIXAÇÃO ✕ MANAUS ✕ LETRAS ✕ MUROS ✕ TAGS ✕ </span></div></div>
+
+<!-- ============ A REVISTA ============ -->
+<section class="sec sec--light" id="revista">
+  <div class="drips" data-in aria-hidden="true"><i style="--x:3%;--h:14px;--w:6px;--d:0.1s"></i><i style="--x:9%;--h:30px;--w:8px;--d:0.5s"></i><i style="--x:17%;--h:19px;--w:5px;--d:0.25s"></i><i style="--x:26%;--h:38px;--w:10px;--d:0.8s"></i><i style="--x:33%;--h:14px;--w:5px;--d:0.3s"></i><i style="--x:41%;--h:26px;--w:7px;--d:0.6s"></i><i style="--x:52%;--h:17px;--w:6px;--d:0.15s"></i><i style="--x:59%;--h:34px;--w:9px;--d:0.9s"></i><i style="--x:68%;--h:22px;--w:6px;--d:0.45s"></i><i style="--x:76%;--h:14px;--w:5px;--d:0.2s"></i><i style="--x:83%;--h:30px;--w:8px;--d:0.7s"></i><i style="--x:91%;--h:20px;--w:6px;--d:0.35s"></i><i style="--x:97%;--h:35px;--w:7px;--d:1s"></i></div>
+  <div class="wrap grid-2">
+    <div>
+      <p class="eyebrow eyebrow--dark" data-reveal>01 — A revista</p>
+      <h2 class="display split" data-reveal>Um projeto autoral<br>para ler a rua.</h2>
+    </div>
+    <div class="prose" data-reveal>
+      <p><strong>MARGINAUARA</strong> é uma revista autoral dedicada à cena do graffiti e da pixação em Manaus. O projeto documenta e apresenta artistas, estilos, letras, identidades e manifestações visuais que atravessam a cidade.</p>
+      <p>Documentar é preservar: reunir em papel o que a rua apaga, dar nome e lugar a quem escreve a cidade e valorizar uma produção visual que merece ser vista de perto.</p>
+      <!-- TEXTO-BASE escrito a partir do briefing. Substitua pelo texto oficial da revista. -->
+    </div>
+  </div>
+  <div class="wrap stagewrap" id="strip">
+    <div class="stage" id="palco">
+      <div class="stage__words" aria-hidden="true">
+        <p><span>GRAFFITI ✕ PIXAÇÃO ✕ MANAUS ✕ LETRAS ✕ MUROS ✕ TAGS ✕ </span><span>GRAFFITI ✕ PIXAÇÃO ✕ MANAUS ✕ LETRAS ✕ MUROS ✕ TAGS ✕ </span></p>
+        <p class="rev"><span>GRAFFITI ✕ PIXAÇÃO ✕ MANAUS ✕ LETRAS ✕ MUROS ✕ TAGS ✕ </span><span>GRAFFITI ✕ PIXAÇÃO ✕ MANAUS ✕ LETRAS ✕ MUROS ✕ TAGS ✕ </span></p>
+      </div>
+      <div class="stage__txt" data-reveal>
+        <p class="stage__q">A rua apaga.<br><em>A revista guarda.</em></p>
+        <p class="stage__meta">25 × 20 cm · grampo canoa · edição impressa</p>
+      </div>
+      <div class="stage__3d" id="card">
+        <div class="stage__card">
+          <a class="mag" id="magEntry" href="leitor.html" aria-label="Abrir a revista MARGINAUARA e ler online, página por página">
+            <span class="mag__book" aria-hidden="true">
+              <span class="mag__under"><img src="assets/revista/p-14.jpg" alt="" width="2000" height="1500" loading="lazy" decoding="async"><i class="mag__shade"></i></span>
+              <span class="mag__cover">
+                <span class="mag__face mag__front"><img src="assets/revista/p-01.jpg" alt="" width="2000" height="1500" loading="lazy" decoding="async"><i class="stage__sheen"></i></span>
+                <span class="mag__face mag__back"></span>
+              </span>
+            </span>
+            <span class="mag__cta"><b>Folhear a revista</b><i aria-hidden="true">→</i></span>
+          </a>
+          <span class="stage__tag t1" aria-hidden="true">N° 01</span>
+          <span class="stage__tag t2" aria-hidden="true">Manaus</span>
+          <i class="stage__x" aria-hidden="true">✕</i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="sec sec--dark" id="galeria">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>02 — Galeria</p>
+    <h2 class="display split" data-reveal>A revista em diferentes perspectivas.</h2>
+  </div>
+  <div class="wrap wrap--wide">
+    <div class="gallery" id="gallery">
+      <div class="gallery__row">
+        <figure class="g g1" style="--r:0.806" data-reveal><button data-cursor="Ver" data-speed=".03" data-full="assets/mockup-pilha-vermelho.jpg" data-cap="Exemplares empilhados"><img src="assets/mockup-pilha-vermelho.jpg" alt="Três exemplares da MARGINAUARA sobre fundo vermelho" loading="lazy"></button><figcaption><i>01</i> Exemplares empilhados</figcaption></figure>
+        <figure class="g g5" style="--r:1" data-reveal><button data-cursor="Ver" data-speed=".02" data-full="assets/mockup-grade.jpg" data-cap="Quatro enquadramentos"><img src="assets/mockup-grade.jpg" alt="Quatro enquadramentos da revista: capa, dobra, lombada e pilha" loading="lazy"></button><figcaption><i>02</i> Quatro enquadramentos</figcaption></figure>
+        <figure class="g g2" style="--r:0.806" data-reveal><button data-cursor="Ver" data-speed="-.02" data-full="assets/mockup-flutuando.jpg" data-cap="Capa, contracapa e miolo"><img src="assets/mockup-flutuando.jpg" alt="Capa, contracapa e miolo da revista flutuando em fundo preto" loading="lazy"></button><figcaption><i>03</i> Capa, contracapa e miolo</figcaption></figure>
+      </div>
+      <div class="gallery__row">
+        <figure class="g g3" style="--r:0.806" data-reveal><button data-cursor="Ver" data-speed=".04" data-full="assets/mockup-grampo.jpg" data-cap="Detalhe do grampo"><img src="assets/mockup-grampo.jpg" alt="Detalhe macro do grampo da lombada" loading="lazy"></button><figcaption><i>04</i> Detalhe do grampo</figcaption></figure>
+        <figure class="g g6" style="--r:1" data-reveal><button data-cursor="Ver" data-speed="-.04" data-full="assets/mockup-parede.jpg" data-cap="Capa na parede"><img src="assets/mockup-parede.jpg" alt="Capa da revista em parede de concreto" loading="lazy"></button><figcaption><i>05</i> Capa na parede</figcaption></figure>
+        <figure class="g g4" style="--r:0.806" data-reveal><button data-cursor="Ver" data-speed="-.03" data-full="assets/mockup-pilha-canetas.jpg" data-cap="Pilha de exemplares"><img src="assets/mockup-pilha-canetas.jpg" alt="Pilha de revistas com marcadores sobre fundo vermelho" loading="lazy"></button><figcaption><i>06</i> Pilha de exemplares</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARTISTAS E CULTURA URBANA ============ -->
+<section class="poster" id="artistas">
+  <div class="poster__words" aria-hidden="true">
+    <p data-speed-x="-.06"><span>GRAFFITI</span><span class="o">PIXAÇÃO</span><span>GRAFFITI</span></p>
+    <p data-speed-x=".06"><span class="o">LETRAS</span><span>TAGS</span><span class="o">MUROS</span></p>
+    <p data-speed-x="-.04"><span>MANAUS</span><span class="o">GRAFFITI</span><span>PIXAÇÃO</span></p>
+  </div>
+  <div class="wrap poster__body">
+    <p class="eyebrow eyebrow--ink" data-reveal>03 — Artistas e cultura urbana</p>
+    <h2 class="display split" data-reveal>Quem escreve<br>a cidade.</h2>
+    <p class="poster__text" data-reveal>A rua é o suporte; o artista, o autor. A MARGINAUARA valoriza as expressões, as identidades visuais e as contribuições de quem desenha, escreve e ocupa a paisagem urbana manauara — e as reúne em papel.</p>
+    <!-- ARTISTAS: adicione somente nomes e textos reais. Exemplo:
+         <ul class="poster__list"><li>Nome do artista</li></ul> -->
+  </div>
+</section>
+
+<!-- ============ UNIVERSO / EDITORIAL ============ -->
+<section class="sec sec--light sec--outline" id="universo">
+  <div class="bgword" aria-hidden="true" data-parallax="0.12">MANAUS</div>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark" data-reveal>04 — Universo</p>
+    <h2 class="display split" data-reveal>Letras, traços,<br>identidades.</h2>
+
+    <ul class="specs" data-reveal>
+      <li><b>28</b><span>páginas de conteúdo artístico</span></li>
+      <li><b>25×20</b><span>cm · formato horizontal</span></li>
+      <li><b>Grampo</b><span>canoa</span></li>
+      <li><b>Manaus</b><span>cena documentada</span></li>
+    </ul>
+
+    <div class="topics">
+      <article data-reveal><i>I</i><h3>Graffiti</h3><p>Estilos, letras e a assinatura de cada artista.</p></article>
+      <article data-reveal><i>II</i><h3>Pixação</h3><p>Escrita de rua, caligrafia e presença na paisagem urbana.</p></article>
+      <article data-reveal><i>III</i><h3>Tipografias urbanas</h3><p>A letra como desenho e como marca no território.</p></article>
+      <article data-reveal><i>IV</i><h3>Registros da cena</h3><p>Artistas e identidades visuais da cena manauara.</p></article>
+    </div>
+
+    <!-- ARTISTAS: bloco oculto até haver conteúdo real. Para ativar, adicione:
+    <div class="artists"><h3>Artistas</h3><ul><li class="artist">Nome real do artista</li></ul></div>
+    Nada aqui é inventado. -->
+  </div>
+</section>
+
+<!-- ============ LOJA ============ -->
+<section class="sec sec--dark shop" id="compre">
+  <div class="wrap grid-2 shop__grid">
+    <div class="shop__media" data-reveal>
+      <img src="assets/mockup-flutuando.jpg" alt="Revista MARGINAUARA — capa, contracapa e miolo" loading="lazy">
+    </div>
+    <div class="shop__info">
+      <p class="eyebrow" data-reveal>05 — Compre a revista</p>
+      <h2 class="display split" data-reveal>MARGINAUARA</h2>
+      <p class="shop__kicker" data-reveal>Comprar revista — Edição impressa</p>
+      <p class="shop__desc" data-reveal>Marginalia Urbana: Graffiti e Pixação na Cena Manauara.</p>
+      <dl class="shop__specs" data-reveal>
+        <div><dt>Preço</dt><dd data-unit>R$ 49,90</dd></div>
+        <div><dt>Formato</dt><dd>25 × 20 cm</dd></div>
+        <div><dt>Conteúdo</dt><dd>28 páginas de conteúdo artístico</dd></div>
+        <div id="paperRow" hidden><dt>Papel</dt><dd id="paper"></dd></div>
+        <div><dt>Acabamento</dt><dd>Grampo</dd></div>
+        <div><dt>Edição</dt><dd>Impressa</dd></div>
+      </dl>
+      <form class="shop__buy" id="buyForm" action="checkout.html" method="get" data-reveal>
+        <div class="shop__row">
+          <div class="qty" role="group" aria-label="Quantidade de revistas">
+            <button type="button" class="qty__b" id="qtyMinus" aria-label="Diminuir quantidade">−</button>
+            <input class="qty__n" id="qty" name="qty" type="number" inputmode="numeric" min="1" max="99" value="1" aria-label="Quantidade">
+            <button type="button" class="qty__b" id="qtyPlus" aria-label="Aumentar quantidade">+</button>
+          </div>
+          <p class="shop__total" aria-live="polite"><span>Total</span><b id="total">R$ 49,90</b><small id="totalNote">1 × R$ 49,90</small></p>
+        </div>
+        <div class="shop__actions">
+          <button class="btn btn--red" type="submit" id="buyBtn"><span>Comprar revista</span></button>
+          <a class="btn btn--ghost" id="contactBtn" href="#" hidden><span>Falar com a MARGINAUARA</span></a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <section class="social" id="contato" aria-labelledby="socialH">
+    <div class="wrap">
+      <h2 class="social__h split" id="socialH" data-reveal>Entre em contato</h2>
+      <p class="social__p" data-reveal>Tem alguma dúvida, precisa de informações ou encontrou algum problema? Entre em contato conosco pelo e-mail abaixo.</p>
+      <a class="social__mail" id="lnkEmail" href="mailto:marginauara@gmail.com" data-cursor="Escrever" data-reveal><span data-handle>marginauara@gmail.com</span><em aria-hidden="true">↗</em></a>
+    </div>
+  </section>
+
+  <div class="wrap foot__row">
+    <img src="assets/logo.png" alt="MARGINAUARA" width="140" height="80">
+    <p>A cidade também é página.</p>
+    <p class="foot__small">© <span id="year"></span> MARGINAUARA · Manaus, Amazonas</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
+  <button class="lightbox__close" id="lbClose" aria-label="Fechar">✕</button>
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/a11y.js"></script>
+</body>
+</html>

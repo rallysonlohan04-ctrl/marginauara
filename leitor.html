@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Ler a revista — MARGINAUARA</title>
+<meta name="description" content="Folheie online uma seleção de páginas da revista MARGINAUARA — Marginalia Urbana: Graffiti e Pixação na Cena Manauara.">
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:title" content="MARGINAUARA — Leitor da revista">
+<meta property="og:description" content="Folheie uma seleção de páginas da revista MARGINAUARA.">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="preload" as="image" href="assets/revista/p-14.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/leitor.css">
+</head>
+<body>
+
+<div class="app" id="app">
+
+  <header class="bar bar--top">
+    <a class="back" href="index.html#revista" aria-label="Voltar ao site da MARGINAUARA"><span aria-hidden="true">←</span><b>MARGINAUARA</b></a>
+  </header>
+
+  <main class="stage" id="stage" aria-label="Leitor da revista MARGINAUARA">
+    <div class="zoom" id="zoom"><div class="book" id="book"></div></div>
+    <div class="loader" id="loader" role="status"><i></i><span>Abrindo a revista</span></div>
+    <p class="hint" id="hint" aria-hidden="true">Arraste ou toque nas laterais para virar a página</p>
+  </main>
+
+  <footer class="bar bar--bot">
+    <div class="nav">
+      <button class="ib" id="prev" type="button" aria-label="Página anterior"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M13 3 6 10l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></button>
+      <label class="pager"><span class="sr">Ir para a página</span>
+        <input id="goto" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" value="1" aria-label="Ir para a página">
+        <em id="pagerExtra"></em><span class="of">/ <b id="total">4</b></span>
+      </label>
+      <button class="ib" id="next" type="button" aria-label="Próxima página"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="m7 3 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></button>
+    </div>
+
+    <input class="range" id="range" type="range" min="1" max="4" step="1" value="1" aria-label="Navegar pelas páginas">
+
+    <div class="tools">
+      <button class="ib" id="zout" type="button" aria-label="Diminuir zoom"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></button>
+      <button class="zr" id="zreset" type="button" aria-label="Voltar ao tamanho original">100%</button>
+      <button class="ib" id="zin" type="button" aria-label="Aumentar zoom"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h12M10 4v12" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></button>
+      <button class="ib" id="fs" type="button" aria-label="Tela cheia" hidden><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></button>
+    </div>
+  </footer>
+
+  <noscript><p class="ns">Ative o JavaScript para folhear a revista.</p></noscript>
+</div>
+
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+<script src="js/reader.js"></script>
+</body>
+</html>
